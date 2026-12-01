@@ -1,167 +1,187 @@
-# Complexity Lab — empreintes publiques
+# Complexity Lab — public hashes
 
-Ce dossier ne contient **aucune donnée de recherche**. Il contient des
-**empreintes cryptographiques** (SHA-256), publiées pour une seule raison :
-prouver qu'un travail existait à une date donnée, sans révéler son contenu.
+> 🔬 **The laboratory, online: [complexity-lab.org](https://complexity-lab.org)** —
+> every prediction's title, its verdict criterion by criterion, and the published
+> refutations live there. This repository holds **only the fingerprints**: they
+> prove dates, not conclusions.
+> · Prediction register: [complexity-lab.org/anteriorite.html](https://complexity-lab.org/anteriorite.html)
+> · Contribute: [complexity-lab.org/contribuer.html](https://complexity-lab.org/contribuer.html)
 
-C'est le principe du pré-enregistrement. Une empreinte ne se remonte pas :
-personne ne peut déduire une hypothèse de recherche de sa signature. Mais
-l'auteur, lui, peut à tout moment produire le document original et montrer qu'il
-donne exactement cette empreinte — ce qui prouve qu'il le détenait avant la
-mesure.
+This folder contains **no research data**. It contains **cryptographic
+fingerprints** (SHA-256), published for a single reason: to prove that a piece of
+work existed on a given date, without revealing its content.
 
-> 📏 *Une preuve qu'on détient seul et qu'on peut réécrire ne prouve rien : ce
-> qui compte, c'est la date qu'un tiers peut constater.*
+That is the principle of pre-registration. A fingerprint cannot be reversed:
+nobody can deduce a research hypothesis from its signature. The author, however,
+can at any time produce the original document and show that it yields exactly
+this fingerprint — which proves they held it before the measurement.
 
-## Ce qui est publié ici, et ce qui ne l'est pas
+> 📏 *A proof you hold alone and can rewrite proves nothing: what counts is the
+> date a third party can observe.*
 
-| | |
-|---|---|
-| ✅ Publié | les empreintes SHA-256, les dates, le nombre de critères de chaque prédiction scellée (annoncés et confrontés) et combien ont été tenus |
-| ⛔ **Non** publié | le **titre** et le **contenu** des prédictions, les données de patients, les cohortes, le registre, le code |
-
-Les titres sont volontairement absents. Un titre de pré-enregistrement décrit
-l'hypothèse testée : le publier reviendrait à livrer la recherche en cours, ce
-que l'empreinte permet justement d'éviter.
-
-## L'état figé
+## What is published here, and what is not
 
 | | |
 |---|---|
-| Chaîne de hachage | **651 647** maillons |
-| Empreinte de tête | `ae06a0fb2f489ae9ba50c41eb98dda3596de958b365e4fc8798c1eacaa10f9a2` |
-| Prédictions scellées | **46**, dont **45 jugées** (voir `scelles.tsv`) |
-| Critères | **203** annoncés · **195** confrontés · **134** tenus · **61** démentis |
-| Date de l'état | 2026-10-14T22:20Z |
+| ✅ Published | the SHA-256 fingerprints, the dates, the number of criteria in each sealed prediction (announced and confronted) and how many held |
+| ⛔ **Not** published | the **title** and the **content** of the predictions, patient data, the cohorts, the register, the code |
 
-⚠️ **Deux colonnes de critères, et c'est voulu.** `criteres_annonces` compte tous
-les critères scellés ; `criteres_confrontes` ne compte que ceux qui ont reçu un
-verdict. Les 8 de différence appartiennent à une prédiction posée dont le calcul
-tourne encore. Avec un seul nombre, l'addition ne tombait pas juste : 134 + 61
-font 195, pas 203.
+The titles are deliberately absent. A pre-registration title describes the
+hypothesis under test: publishing it would amount to handing over the research in
+progress, which is precisely what the fingerprint avoids.
 
-> 📏 *Un compteur qui ne dit pas ce qu'il compte flatte celui qui le publie.*
+## The frozen snapshot
 
-Chaque maillon de la chaîne contient l'empreinte du précédent : modifier une
-seule mesure passée invaliderait tous les maillons suivants. La chaîne est
-revérifiée à chaque passage de l'outil de contrôle, et elle l'a été à
-l'intérieur de chaque copie de sauvegarde.
-
-## Les scellés d'antériorité du 14/10/2026
-
-Il y en a deux, et ils s'additionnent — une pièce ne remplace jamais la
-précédente.
-
-**Celle de 00 h 23 UTC, ancrée dans Bitcoin :**
+⚠️ **This is a snapshot taken on 14 October 2026, not a live figure.** The
+laboratory has kept sealing predictions since. The current, automatically
+recomputed counts are published on
+[complexity-lab.org](https://complexity-lab.org); the numbers below are kept as
+they were on that date, because a snapshot that gets quietly updated is no longer
+a snapshot.
 
 | | |
 |---|---|
-| Fichiers couverts | 242 (1 703 016 278 octets) |
-| **Empreinte racine du contenu** | `397d0deb03105c8d7d3813924bb33a51abd98ede35a91ea92c4167b552f81094` |
-| Empreinte de la pièce soumise | `14752a5d35a379b39904d0c440ecd8c6f03e627037bf08df612f3780847d8dcc` |
-| État du code | commit git `4d6bad805350335d6b2520b178f9be148f01d742` |
-| Bitcoin | **ancrée** · 4 calendriers sur 4 · blocs 971 315, 971 319, 971 354, 971 357 |
+| Hash chain | **651,647** links |
+| Head fingerprint | `ae06a0fb2f489ae9ba50c41eb98dda3596de958b365e4fc8798c1eacaa10f9a2` |
+| Sealed predictions | **46**, of which **45 judged** (see `scelles.tsv`) |
+| Criteria | **203** announced · **195** confronted · **134** held · **61** refuted |
+| Snapshot date | 2026-10-14T22:20Z |
 
-⚠️ Cette pièce fige un **chantier en cours**, et c'est voulu : à la seconde
-où elle a été scellée, la prédiction n°32 était posée mais pas encore jugée
-(son verdict, 5 critères tenus sur 6, est depuis inscrit au registre). Un
-scellé d'antériorité prouve qu'un texte existait à une date ; il ne prouve
-pas que le travail était fini, et il ne permet pas d'en choisir l'issue
-après coup — les critères étaient écrits dans le texte scellé, avec leur
-sens et leur seuil.
+⚠️ **Two criteria columns, and that is deliberate.** `criteres_annonces` counts
+every sealed criterion; `criteres_confrontes` counts only those that received a
+verdict. The 8 of difference belong to a prediction that was posed while its
+computation was still running. With a single number the arithmetic did not add
+up: 134 + 61 make 195, not 203.
 
-> 📏 *Une preuve de date n'est pas une preuve d'achèvement.*
+> 📏 *A counter that does not say what it counts flatters whoever publishes it.*
 
-**Celle de 07 h 55 UTC, soumise le même jour :**
+Every link in the chain contains the fingerprint of the previous one: altering a
+single past measurement would invalidate every following link. The chain is
+re-verified on every pass of the control tool, and it was verified inside each
+backup copy.
+
+## The priority seals of 14 October 2026
+
+There are two, and they add up — one piece never replaces the previous one.
+
+**The 00:23 UTC one, anchored in Bitcoin:**
 
 | | |
 |---|---|
-| Fichiers couverts | 253 (1 830 395 Ko environ, 1 745,7 Mo) |
-| **Empreinte racine du contenu** | `04d03caa28f19cd9e891789a1a870e2587c179e12a89eb78539fafe9cb652619` |
-| Empreinte de la pièce soumise | `e3660383a9e269b76861f2e41b978bffa018e54da898cd1c39365317dbaf1d6f` |
-| Bitcoin | soumise aux 4 calendriers · **pas encore mûre** |
+| Files covered | 242 (1,703,016,278 bytes) |
+| **Root fingerprint of the content** | `397d0deb03105c8d7d3813924bb33a51abd98ede35a91ea92c4167b552f81094` |
+| Fingerprint of the submitted piece | `14752a5d35a379b39904d0c440ecd8c6f03e627037bf08df612f3780847d8dcc` |
+| State of the code | git commit `4d6bad805350335d6b2520b178f9be148f01d742` |
+| Bitcoin | **anchored** · 4 calendars out of 4 · blocks 971,315, 971,319, 971,354, 971,357 |
 
-Méthode : SHA-256 de chaque fichier, puis les lignes `<sha256> <octets> <chemin>`
-triées par chemin et jointes — l'empreinte racine est le SHA-256 de cet ensemble.
-Elle est donc recalculable par quiconque détient les mêmes fichiers.
+⚠️ This piece freezes **work in progress**, and that is intended: at the second it
+was sealed, prediction no. 32 had been posed but not yet judged (its verdict, 5
+criteria held out of 6, has since been recorded in the register). A priority seal
+proves that a text existed on a date; it does not prove the work was finished,
+and it does not allow its outcome to be chosen afterwards — the criteria were
+written inside the sealed text, with their direction and their threshold.
 
-### Horodatage par la chaîne Bitcoin
+> 📏 *A proof of date is not a proof of completion.*
 
-L'empreinte de la pièce a été soumise à **quatre calendriers OpenTimestamps
-indépendants**, qui l'agrègent puis l'inscrivent dans une transaction Bitcoin :
+**The 07:55 UTC one, submitted the same day:**
+
+| | |
+|---|---|
+| Files covered | 253 (about 1,830,395 KB, 1,745.7 MB) |
+| **Root fingerprint of the content** | `04d03caa28f19cd9e891789a1a870e2587c179e12a89eb78539fafe9cb652619` |
+| Fingerprint of the submitted piece | `e3660383a9e269b76861f2e41b978bffa018e54da898cd1c39365317dbaf1d6f` |
+| Bitcoin | submitted to the 4 calendars · **not yet mature** |
+
+Method: SHA-256 of each file, then the lines `<sha256> <bytes> <path>` sorted by
+path and joined — the root fingerprint is the SHA-256 of that whole. It is
+therefore recomputable by anyone holding the same files.
+
+### Timestamping through the Bitcoin chain
+
+The fingerprint of the piece was submitted to **four independent OpenTimestamps
+calendars**, which aggregate it and then record it in a Bitcoin transaction:
 
 - `a.pool.opentimestamps.org`
 - `b.pool.opentimestamps.org`
 - `a.pool.eternitywall.com`
 - `ots.btc.catallaxy.com`
 
-Les quatre ont accusé réception (4 reçus sur 4, aucun échec). **Seule
-l'empreinte a quitté la machine — jamais un fichier.**
+All four acknowledged receipt (4 receipts out of 4, no failure). **Only the
+fingerprint left the machine — never a file.**
 
-Les calendriers agrègent les demandes avant de les inscrire dans un bloc ;
-l'opération prend de quelques heures à quelques jours. **La pièce de 00 h 23
-est désormais mûre** : ses quatre attestations ont été récoltées, blocs
-971 315, 971 319, 971 354 et 971 357. Les deux pièces du 11/10/2026 le sont
-également (bloc 971 087). Celle de 07 h 55 ne l'est pas encore, et tant
-qu'elle ne l'est pas, elle est *soumise*, pas *prouvée* — c'est écrit ici
-plutôt que supposé.
+The calendars aggregate requests before recording them in a block; the operation
+takes from a few hours to a few days. **The 00:23 piece is now mature**: its four
+attestations have been collected, blocks 971,315, 971,319, 971,354 and 971,357.
+The two pieces of 11 October 2026 are mature as well (block 971,087). The 07:55
+one is not yet, and until it is, it is *submitted*, not *proven* — which is
+written here rather than assumed.
 
-## Ce qui a changé depuis la première publication
+## What changed since the first publication
 
-Ce dépôt a été publié le 14/10/2026 avec 32 prédictions. Il en porte **41**
-le même jour : neuf de plus en une journée, dont les premières mesures de ce
-laboratoire sur une **issue clinique** (réponse à un traitement, survie) et
-plusieurs **démentis** — dont un qui retire les trois quarts de la portée du
-résultat le plus cité, et un autre qui montre qu'une correction d'un biais
-réel **dégrade** le classement.
+This repository was published on 14 October 2026 with 32 predictions. It carries
+**41** the same day: nine more in a single day, including this laboratory's first
+measurements on a **clinical outcome** (treatment response, survival) and several
+**refutations** — one of which removes three quarters of the reach of its most
+cited result, and another which shows that correcting a real bias **degrades**
+the ranking.
 
-⭐ **Et la 42ᵉ est le démenti de la 37ᵉ.** La première mesure de ce
-laboratoire sur une issue clinique (AUC 0,728 sur 26 patients) a été refaite
-le même jour sur 65 patients : **0,541**, et 30 % des groupes de gènes tirés
-au hasard font aussi bien, contre 2,5 % sur la première cohorte. La
-prédiction scellée exigeait, avant la mesure, que ce démenti soit écrit
-« aussi fort que s'il tenait ». Il l'est, dans la carte du chiffre qu'il
-corrige.
+⭐ **And the 42nd is the refutation of the 37th.** This laboratory's first
+measurement on a clinical outcome (AUC 0.728 on 26 patients) was redone the same
+day on 65 patients: **0.541**, and 30% of randomly drawn gene sets do just as
+well, against 2.5% on the first cohort. The sealed prediction required, before
+the measurement, that this refutation be written "as loudly as if it had held".
+It is, on the page of the very figure it corrects.
 
-Le détail de chaque prédiction, son titre et son verdict critère par critère
-sont sur <https://complexity-lab.org/anteriorite.html>. Ici ne figurent que
-les empreintes : elles prouvent les dates, pas les conclusions.
+The detail of each prediction, its title and its verdict criterion by criterion
+are at <https://complexity-lab.org/anteriorite.html>. Only the fingerprints
+appear here: they prove the dates, not the conclusions.
 
-## Vérifier soi-même
+## Check it yourself
 
 ```bash
-# L'empreinte d'une pièce d'antériorité
+# The fingerprint of a priority piece
 sha256sum anteriorite-20261013-222345.txt
 # -> 14752a5d35a379b39904d0c440ecd8c6f03e627037bf08df612f3780847d8dcc
 
-# L'attestation OpenTimestamps (outil `ots`) : elle nomme le bloc Bitcoin
+# The OpenTimestamps attestation (the `ots` tool): it names the Bitcoin block
 ots verify anteriorite-20261013-222345.txt.ots
 ```
 
-## Le taux de réussite n'est pas publié ici, et c'est volontaire
+## The success rate is not published here, and that is deliberate
 
-`scelles.tsv` donne, pour chaque prédiction, le nombre de critères posés et le
-nombre tenus. Le total s'en déduit — mais il dépend de conventions de comptage
-(que fait-on d'un critère « mal posé », d'une prédiction partiellement
-vérifiée ?). Deux comptages indépendants du même registre ont donné des totaux
-différents le 14/10/2026 — l'un d'eux lisait les verdicts dans une forme de
-maillon que le registre n'écrit plus, et rendait « rien » au lieu de « je ne
-sais pas lire ça ». Le chiffre agrégé est donc publié sur
-<https://complexity-lab.org>, avec sa définition, et recalculé automatiquement
-à partir du registre — pas recopié à la main ici.
+`scelles.tsv` gives, for each prediction, the number of criteria posed and the
+number held. The total follows — but it depends on counting conventions (what do
+you do with a badly posed criterion, or a partially verified prediction?). Two
+independent counts of the same register produced different totals on 14 October
+2026 — one of them read verdicts in a link format the register no longer writes,
+and returned "nothing" instead of "I cannot read that". The aggregate figure is
+therefore published on <https://complexity-lab.org>, with its definition, and
+recomputed automatically from the register — not copied by hand here.
 
-> 📏 *Un compteur qui ne dit pas ce qu'il compte flatte celui qui le publie.*
+> 📏 *A counter that does not say what it counts flatters whoever publishes it.*
 
-## Ce que ces empreintes ne prouvent pas
+## What these fingerprints do not prove
 
-- Elles ne prouvent **pas** qu'un résultat est juste. Elles prouvent qu'une
-  prédiction a été écrite **avant** d'être confrontée à la mesure.
-- Elles ne prouvent **pas** une invention, ni n'en réservent la propriété.
-- Une empreinte prouve un **contenu**. La **date** devient opposable grâce au
-  dépôt hors du poste de travail — c'est le rôle de l'ancrage Bitcoin ci-dessus.
+- They do **not** prove that a result is correct. They prove that a prediction
+  was written **before** being confronted with the measurement.
+- They do **not** prove an invention, nor do they reserve any ownership of one.
+- A fingerprint proves a **content**. The **date** becomes opposable through
+  deposit outside the workstation — that is the role of the Bitcoin anchoring
+  above.
+
+## Related repository
+
+[**complexity-lab-verification**](https://github.com/Damienchapus/complexity-lab-verification)
+— the runnable machinery behind these fingerprints: the recomputable-claims
+ledger, its SHA-256 chain, the watchdog that re-derives every published figure,
+sealed pre-registration and the refutation kit. Apache 2.0, 27 tests, no network.
 
 ---
 
-*Complexity Lab — Damien Chapus (EI). Les sources de données externes utilisées
-par ce laboratoire, leurs licences et leurs limites sont documentées
-publiquement sur <https://complexity-lab.org>.*
+*Complexity Lab — Damien Chapus (sole trader). The external data sources used by
+this laboratory, their licences and their limits are documented publicly on
+<https://complexity-lab.org>.*
+
+*Ce README était en français jusqu'au 01/12/2026. Il est passé à l'anglais parce
+qu'un dépôt de recherche se lit en anglais, et pour que le laboratoire en ligne
+soit trouvé : <https://complexity-lab.org>.*
